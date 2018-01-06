@@ -1,3 +1,3 @@
 # Welcome to jExtract Wiki! 
-## Here's some useful links for you: 
+Here you can find useful info about what jExtract can and how to use its functionality.
 
